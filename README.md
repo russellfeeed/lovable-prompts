@@ -4,6 +4,10 @@ A curated collection of reusable, practical prompts for building, maintaining an
 
 The emphasis is on prompts that help turn AI-assisted development into a disciplined, repeatable process — from project documentation and collaboration to security, quality and ongoing maintenance.
 
+## Start here
+
+**[The hybrid Lovable development playbook](PLAYBOOK.md)** — a beginner-friendly guide to connecting your Lovable project to GitHub, preparing a developer handover, onboarding an external coding agent, making your first change and reviewing it before it returns to Lovable. Ideal for users looking to reduce Lovable credit consumption without abandoning the platform.
+
 ## Prompt catalogue
 
 | Prompt | Category | When to use it |
@@ -37,6 +41,7 @@ The prompt requests documentation only. It does not authorise changes to applica
 ```text
 lovable-prompts/
 ├── README.md
+├── PLAYBOOK.md
 ├── LICENSE
 └── prompts/
     └── developer-handover.md
